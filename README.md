@@ -5,7 +5,7 @@
 [![Solidity](https://img.shields.io/badge/Solidity-0.8.20-363636)](./contract/contracts/MultiSigWallet.sol)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
 
-<img src="https://github.com/user-attachments/assets/f0f1b147-7476-4650-a324-2f27119e71e8" alt="MultiSig Guardian Logo" width="175"/>
+<img src="https://github.com/user-attachments/assets/7ece3f8a-abe6-4d15-9136-a68cb191d7e2" alt="MultiSig Guardian Logo" width="175"/>
 
 Threshold M-of-N EVM Multi-Signature Wallet and on-chain governance dApp featuring self-governed owner management, cooldown-enforced execution, and dynamic confirmation escalation via an off-chain risk oracle.
 
