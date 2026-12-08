@@ -1,6 +1,6 @@
 # EVM Multi-Signature Governance Wallet (`evm-multisig-guardian`)
 
-[![Deployment Status](https://img.shields.io/badge/Deployment-Live-brightgreen)](https://multisig-task-onchain.vercel.app)
+[![Deployment Status](https://img.shields.io/badge/Deployment-Live-brightgreen)](https://evm-multisig-guardian.vercel.app)
 [![GitHub Repo](https://img.shields.io/badge/GitHub-Repository-blue)](https://github.com/ahkharsha/evm-multisig-guardian)
 [![Solidity](https://img.shields.io/badge/Solidity-0.8.20-363636)](./contract/contracts/MultiSigWallet.sol)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
@@ -13,7 +13,7 @@ Threshold M-of-N EVM Multi-Signature Wallet and on-chain governance dApp featuri
 
 ## Quick Links
 
-- **Live Web UI:** [https://multisig-task-onchain.vercel.app](https://multisig-task-onchain.vercel.app)
+- **Live Web UI:** [https://evm-multisig-guardian.vercel.app](https://evm-multisig-guardian.vercel.app)
 - **Sepolia Contract:** [0xA6E566b61A8596370C384C76d27485742F43e979](https://sepolia.etherscan.io/address/0xA6E566b61A8596370C384C76d27485742F43e979) (Ethereum Sepolia Testnet)
 - **Repository:** [https://github.com/ahkharsha/evm-multisig-guardian](https://github.com/ahkharsha/evm-multisig-guardian)
 - **Demo Video:** [Watch Walkthrough](http://youtu.be/pe2unzAxV0M)
